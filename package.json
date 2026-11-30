@@ -14,7 +14,7 @@
     "scan:secrets": "bash scripts/scan-secrets.sh"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
+    "@axe-core/playwright": "4.14.1",
     "@playwright/test": "1.65.1",
     "eslint": "10.15.0",
     "stylelint": "18.1.0"
