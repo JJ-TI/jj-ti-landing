@@ -49,7 +49,8 @@ npm run check
 npm run scan:secrets
 ```
 
-`npm run check` ejecuta ESLint, Stylelint, enlaces locales y pruebas de navegador.
+`npm run check` ejecuta ESLint, Stylelint, enlaces locales, pruebas unitarias y pruebas de navegador.
+`npm run test:unit` verifica la preparación local del contacto sin iniciar un navegador.
 Playwright inicia y detiene su propio servidor en el puerto 8765; ese puerto debe
 estar libre. No reutiliza servidores ajenos. Las pruebas bloquean peticiones
 externas y no envían mensajes de WhatsApp ni correos.
@@ -67,7 +68,8 @@ preferencias del sistema, almacenamiento bloqueado, movimiento reducido,
 diagramas y selección de consulta de software. Los resultados y adjuntos axe quedan en
 `playwright-report/` y `test-results/` (ignorados por Git).
 
-Consulta [el alcance y las comprobaciones de accesibilidad](docs/accessibility.md).
+Consulta [el alcance y las comprobaciones de accesibilidad](docs/accessibility.md) y el
+[contrato de tokens visuales](docs/ui-ux/TOKENS.md).
 
 ## Integración continua y seguridad
 
@@ -131,6 +133,9 @@ enlaces `https://wa.me/` de `index.html` y la expectativa de destino en las prue
 El teléfono es información pública de contacto, no una credencial.
 
 ## Pendientes de producto y operación
+
+Consulta el [brief](docs/product/BRIEF.md), la [guía de contribución](CONTRIBUTING.md),
+las [compuertas](docs/GATES.md) y el [runbook de verificación](docs/runbook.md).
 
 - Logo oficial, favicon y recursos visuales definitivos.
 - Confirmar recepción real del mensaje desde la cuenta comercial de WhatsApp.

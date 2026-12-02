@@ -9,8 +9,9 @@
     "lint": "eslint js tests playwright.config.cjs && stylelint 'css/*.css'",
     "check:links": "python3 scripts/check_links.py",
     "test": "playwright test",
+    "test:unit": "node --test tests/unit/test_form.cjs",
     "test:accessibility": "playwright test --grep accesibilidad",
-    "check": "npm run lint && npm run check:links && npm test",
+    "check": "npm run lint && npm run check:links && npm run test:unit && npm test",
     "scan:secrets": "bash scripts/scan-secrets.sh"
   },
   "devDependencies": {
